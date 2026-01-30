@@ -44,6 +44,7 @@ public class SingletonPredictionContext extends PredictionContext {
 
 	@Override
 	public boolean equals(Object o) {
+		PredictionContext.checkTimeout();
 		if (this == o) {
 			return true;
 		}

@@ -62,6 +62,7 @@ public class ArrayPredictionContext extends PredictionContext {
 
 	@Override
 	public boolean equals(Object o) {
+		PredictionContext.checkTimeout();
 		if (this == o) {
 			return true;
 		}
